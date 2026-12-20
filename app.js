@@ -31,8 +31,6 @@ mongoose.connect("mongodb+srv://admin-jeu:XcP1YyXDL3xGMmb6@cluster0-4muqy.mongod
   useNewUrlParser: true,
   useUnifiedTopology: true,
   useFindAndModify: false,
-  tlsAllowInvalidCertificates: true,
-  sslValidate: false
 });
 mongoose.set("useCreateIndex", true);
 const postSchema = {
