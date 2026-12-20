@@ -27,10 +27,11 @@ app.use(session({
 app.use(passport.initialize());
 app.use(passport.session());
 
-mongoose.connect("mongodb+srv://admin-jeu:XcP1YyXDL3xGMmb6@cluster0-4muqy.mongodb.net/<dbname>?retryWrites=true&w=majority", {
+mongoose.connect("mongodb+srv://admin-jeu:XcP1YyXDL3xGMmb6@cluster0-4muqy.mongodb.net/YOUR_DB_NAME?retryWrites=true&w=majority", {
   useNewUrlParser: true,
   useUnifiedTopology: true,
-  useFindAndModify: false
+  useFindAndModify: false,
+  tlsAllowInvalidCertificates: true
 });
 mongoose.set("useCreateIndex", true);
 const postSchema = {
